@@ -1,4 +1,4 @@
-# Sumo Robot 🤖
+# Sumo Robot
 
 **🏆 First place** in a sumo robot competition (2022)
 
